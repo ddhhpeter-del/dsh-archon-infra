@@ -1,0 +1,40 @@
+{
+  "name": "@dsh-local/dsh-archon-infra",
+  "version": "0.4.0",
+  "description": "Archon 约束强制工具链：classify_project + create_project/archive_project/append_memory/cleanup_space（受控落地；append_memory 同步MEMORY 缺省开启，记日志即自动带项目 MEMORY.md 进展）+ write/edit 写闸（tools.guard 白名单）。",
+  "keywords": [
+    "dsh",
+    "archon",
+    "infra",
+    "tool",
+    "cordis"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-tools": "^0.1.0-rc.8",
+    "@deepseek-ai/schemastery": "^3.18.1"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,7 @@
+# dsh-archon-infra bundle layer
+# 通过 `dsh plugin --profile web add <本目录>` 安装。本层在 profile 基础 bundles 之后应用，
+# 把工具插件节点插入 profile 的 Cordis 树。用户可在自己的 cordis.patch.yml 覆盖本层任何行。
+- insert:
+    - id: dsh-archon-infra
+      name: '@dsh-local/dsh-archon-infra'
+      config: {}
